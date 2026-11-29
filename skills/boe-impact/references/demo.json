@@ -43,6 +43,6 @@
     "warnings": [
       "Search covers only this law and the selected date. A matched article is not a finding of legal applicability. Use boe_compare with its returned block_id and explicit dates."
     ],
-    "notice": "Independent software by Sami Halawa; not an official government service. Verify consequential decisions in the official source."
+    "notice": "Independent software by Agents AI Ltd.; not an official government service. Verify consequential decisions in the official source."
   }
 }

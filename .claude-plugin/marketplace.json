@@ -1,19 +1,19 @@
 {
   "name": "boe-impact",
   "owner": {
-    "name": "Sami Halawa",
+    "name": "Agents AI Ltd.",
     "email": "sami@samihalawa.com"
   },
   "metadata": {
     "description": "Find articles in Spanish laws and regulations (leyes y normativa de España). Search a verified BOE law identifier by title or text and cite the available dated wording.",
-    "version": "0.6.6"
+    "version": "0.6.8"
   },
   "plugins": [
     {
       "name": "boe-impact",
       "source": "./",
       "description": "Find articles in Spanish laws and regulations (leyes y normativa de España). Search a verified BOE law identifier by title or text and cite the available dated wording.",
-      "version": "0.6.6"
+      "version": "0.6.8"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "author": {
     "email": "sami@samihalawa.com",
-    "name": "Sami Halawa"
+    "name": "Agents AI Ltd."
   },
   "description": "Find articles in Spanish laws and regulations (leyes y normativa de España). Search a verified BOE law identifier by title or text and cite the available dated wording.",
   "extensions": {
@@ -16,7 +16,7 @@
           "Find provisions about minor contracts in Spanish law BOE-A-2017-12902.",
           "Localiza artículos sobre arrendamientos en BOE-A-1994-26003 y enlaza el texto del BOE."
         ],
-        "developerName": "Sami Halawa",
+        "developerName": "Agents AI Ltd.",
         "displayName": "Spain Laws & BOE",
         "logo": "./assets/logo.png",
         "longDescription": "Find the article you need in a law or regulation from Spain (España). Search headings or full text inside a consolidated BOE law using its verified identifier. Get matching article or block identifiers, available version details, excerpts and original links. Useful for checking wording and locating the provisions to read. Comparing changes or applicability requires the relevant texts and additional review. The connector searches within a named law; it does not find every law from a topic, determine legal compliance or set up alerts.",
@@ -357,7 +357,7 @@
   ],
   "license": "MIT",
   "name": "boe-impact",
-  "version": "0.6.7",
+  "version": "0.6.8",
   "homepage": "https://aiplugins.megawebs.com/plugins/boe-impact",
   "repository": "https://github.com/samihalawa/boe-impact"
 }
